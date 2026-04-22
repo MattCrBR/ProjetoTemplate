@@ -1,12 +1,12 @@
 {
-  "title": "Landing page template for developers & startups",
-  "text": "Beautifully designed templates using React.js, ant design and styled-components! Save weeks of time and build your landing page in minutes.",
+  "title": "Produtos impressos em 3D sob medida para você",
+  "text": "Na Lume3D você encontra peças únicas e produzidas com tecnologia de impressão 3D de alta precisão.",
   "button": [
     {
-      "title": "Explore"
+      "title": "Ver produtos"
     },
     {
-      "title": "Learn more",
+      "title": "Saiba mais",
       "color": "#fff"
     }
   ]

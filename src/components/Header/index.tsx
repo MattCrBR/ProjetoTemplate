@@ -59,7 +59,7 @@ const Header = ({ t }: { t: TFunction }) => {
       <Container>
         <Row justify="space-between">
           <LogoContainer to="/" aria-label="homepage">
-            <SvgIcon src="logo.svg" width="101px" height="64px" />
+            <img src="/img/lume3d.png" alt="Lume3D" height="70px" />
           </LogoContainer>
           <NotHidden>
             <MenuItem />

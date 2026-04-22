@@ -1,15 +1,15 @@
 {
-  "title": "Light, fast & responsive",
-  "text": "This template is ready to use, so you don't need to change anything at a component level, unless you want to customize the default styling.",
+  "title": "Tecnologia de ponta em impressão 3D",
+  "text": "Na Lume3D, utilizamos as melhores impressoras e materiais do mercado para garantir qualidade e precisão em cada produto.",
   "section": [
     {
-      "title": "Why Antd?",
-      "content": "Ant Design is a React UI library that has a lot of easy-to-use components for building elegant UI.",
+      "title": "Alta qualidade",
+      "content": "Nossos produtos são impressos com filamentos de qualidade, garantindo durabilidade e acabamento impecável.",
       "icon": "notes.svg"
     },
     {
-      "title": "Why styled-components?",
-      "content": "Styled Components gives you total control over your components.",
+      "title": "Garantia total",
+      "content": "Cada peça tem garantia de entrega e de qualidade.",
       "icon": "notes.svg"
     }
   ]
