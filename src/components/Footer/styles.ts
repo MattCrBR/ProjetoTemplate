@@ -2,14 +2,14 @@ import styled from "styled-components";
 import { Link } from "react-router-dom";
 
 export const FooterSection = styled("footer")`
-  background: rgb(241, 242, 243);
+  background: #030c21;
   padding: 2.5rem 0;
 `;
 
 export const Title = styled("h4")`
   font-size: 22px;
   text-transform: capitalize;
-  color: #193260;
+  color: #d5d8dd;
 
   @media screen and (max-width: 414px) {
     padding: 1.5rem 0;
@@ -25,12 +25,12 @@ export const NavLink = styled(Link)`
   &:hover,
   &:active,
   &:focus {
-    color: #193260;
+    color: #d5d8dd;
   }
 `;
 
 export const Extra = styled("section")`
-  background: rgb(241, 242, 243);
+  background: #030c21;
   position: relative;
   width: 100%;
   margin-right: auto;
@@ -44,14 +44,14 @@ export const LogoContainer = styled("div")`
 `;
 
 export const Para = styled("div")`
-  color: #18216d;
+  color: #d5d8dd;
   font-size: 14px;
   width: 70%;
 `;
 
 export const Large = styled(Link)`
   font-size: 16px;
-  color: #000;
+  color: #d5d8dd;
   cursor: pointer;
   transition: all 0.2s ease-in-out;
   text-transform: capitalize;
@@ -62,23 +62,23 @@ export const Large = styled(Link)`
   max-width: max-content;
 
   &:hover {
-    color: rgb(255, 130, 92);
+    color: #3c83f6;
     text-underline-position: under;
-    text-decoration: rgb(255, 130, 92) wavy underline;
+    text-decoration: #3c83f6 wavy underline;
   }
 `;
 
 export const Chat = styled("p")`
-  color: #193260;
+  color: #d5d8dd;
   max-width: fit-content;
-  border-bottom: 1px solid #193260;
+  border-bottom: 1px solid #d5d8dd;
   cursor: pointer;
   margin-top: 1rem;
   transition: all 0.3s ease-in-out;
 
   &:hover {
-    border-bottom: 1px solid rgb(255, 130, 92);
-    color: rgb(255, 130, 92);
+    border-bottom: 1px solid #3c83f6;
+    color: #3c83f6;
   }
 `;
 
@@ -129,7 +129,7 @@ export const FooterContainer = styled("div")`
 export const Language = styled("h4")`
   font-size: 22px;
   text-transform: capitalize;
-  color: #193260;
+  color: #d5d8dd;
 
   @media screen and (max-width: 414px) {
     padding: 1.5rem 0;
@@ -139,7 +139,7 @@ export const Language = styled("h4")`
 export const Label = styled("label")`
   font-size: 22px;
   text-transform: capitalize;
-  color: #193260;
+  color: #d5d8dd;
   display: block;
   margin-bottom: 2rem;
   font-family: "Motiva Sans Bold", serif;

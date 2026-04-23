@@ -66,11 +66,11 @@ const Footer = ({ t }: { t: TFunction }) => {
           >
             <NavLink to="/">
               <LogoContainer>
-                <img src="/img/lume3d.png" alt="Lume3D" height="50px" />
+                <img src="/img/lume3dbranco.png" alt="Lume3D" height="50px" />
               </LogoContainer>
             </NavLink>
             <FooterContainer>
-              <p style={{ color: "#193260", fontSize: "0.9rem" }}>© 2025 Lume3D — Todos os direitos reservados</p>
+              <p style={{ color: "#d5d8dd", fontSize: "0.9rem" }}>© 2025 Lume3D — Todos os direitos reservados</p>
             </FooterContainer>
           </Row>
         </Container>
